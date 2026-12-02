@@ -358,3 +358,136 @@ img {
     color: #fff;
     margin-top: 50px;
 }
+
+/* Tablet */
+@media screen and (max-width: 992px) {
+
+    .container {
+        gap: 0;
+    }
+
+    .navlink {
+        font-size: 16px;
+        padding: 8px;
+    }
+
+    .profile-image {
+        width: 250px;
+        height: 330px;
+        margin: 0;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 90%;
+    }
+
+}
+
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+
+    /* Navbar */
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px 5px;
+    }
+
+    .container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .navlink {
+        font-size: 14px;
+        padding: 6px;
+    }
+
+    /* Home */
+    .home {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+        padding: 40px 15px;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .intro {
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+    }
+
+    .pic-name {
+        font-size: 28px;
+    }
+
+    .description {
+        font-size: 16px;
+        margin: 10px 0;
+    }
+
+    .profile-image {
+        width: 220px;
+        height: 280px;
+        margin: 0;
+    }
+
+    /* About */
+    .about {
+        padding: 20px;
+    }
+
+    .About_me {
+        font-size: 35px;
+        justify-content: center;
+    }
+
+    .about-content {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .about-para,
+    .about-info {
+        width: 100%;
+        margin: 0;
+    }
+
+    .para {
+        font-size: 16px;
+    }
+
+    /* Projects, Skills, Education */
+    .card-container {
+        grid-template-columns: 1fr;
+        width: 90%;
+        gap: 25px;
+        /* margin: 30px auto; */
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .card-img-top {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+    }
+
+    /* Footer */
+    .footer {
+        margin-top: 20px;
+    }
+
+}
