@@ -386,6 +386,14 @@ img {
     color: #fff;
     margin-top: 50px;
 }
+.linkedln {
+    color: black;
+    height: 20px;
+    width: 20px;
+}
+.github {
+    color: black;
+}
 
 /* Tablet */
 @media screen and (max-width: 992px) {
