@@ -12,7 +12,7 @@
     width: 100%;
     height: 60px;
     border-radius: 50%;
-    margin-top: 20px;
+    paddin-top: 30px;
     margin-right: 200px;
     margin-left: 50px;
     font-weight: bold;
@@ -27,10 +27,22 @@
     align-items: center;
     background-color: #c3d5e7;
     padding: 10px;
+    gap: 10px;
+    list-style: none;
     
     
 
     
+}
+
+.navbar {
+    width: 100%;
+    min-height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #c3d5e7;
+    padding: 10px 5%;
 }
 nav ul{
     list-style: none;
@@ -54,6 +66,7 @@ nav ul{
 }
 .navlink:hover{
     color: #b2cfef;
+    text-decortation: none;
 
 }
 
